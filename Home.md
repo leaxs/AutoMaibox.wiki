@@ -1,1 +1,1 @@
-WIP
+AutoMailbox is automatisation of [forestry mailbox](https://forestryforminecraft.info/mail:mailbox) with two mains blocks : the _letter receiver_ and the _letter sender_
